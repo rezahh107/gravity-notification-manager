@@ -41,9 +41,9 @@ First-party/provider-maintained material inspected: `IPeCompany/SmsPanelV2.Larav
 - Sender discovery: **supported** through `GET /v1/line`; first-party `LineResponse` defines `data` as an array of line numbers.
 - Sender format: provider numeric line.
 
-### FarazSMS / IranPayamak
+### Faraz SMS
 
-Official public API documentation inspected: `https://docs.iranpayamak.com/`.
+Official public API documentation inspected: `https://docs.farazsms.com/`.
 
 - Plain delivery: `POST https://api.iranpayamak.com/ws/v1/sms/simple`, header `Api-Key`, fields `text`, `line_number`, `recipients`, and `number_format`.
 - Pattern delivery: `POST /ws/v1/sms/pattern`, also using `Api-Key`.

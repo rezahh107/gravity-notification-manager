@@ -1,6 +1,6 @@
 <?php
 /**
- * FarazSMS / IranPayamak SMS provider.
+ * Faraz SMS provider.
  *
  * @package GravityNotify
  */
